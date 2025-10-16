@@ -1,0 +1,11 @@
+C:\SourceCode\MokAlive\MokAlive\MokAlive\bin\Release\MokAlive.exe.config
+C:\SourceCode\MokAlive\MokAlive\MokAlive\bin\Release\MokAlive.exe
+C:\SourceCode\MokAlive\MokAlive\MokAlive\bin\Release\MokAlive.pdb
+C:\SourceCode\MokAlive\MokAlive\MokAlive\obj\Release\MokAlive.csproj.AssemblyReference.cache
+C:\SourceCode\MokAlive\MokAlive\MokAlive\obj\Release\MokAlive.MainForm.resources
+C:\SourceCode\MokAlive\MokAlive\MokAlive\obj\Release\MokAlive.Properties.Resources.resources
+C:\SourceCode\MokAlive\MokAlive\MokAlive\obj\Release\MokAlive.csproj.GenerateResource.cache
+C:\SourceCode\MokAlive\MokAlive\MokAlive\obj\Release\MokAlive.csproj.CoreCompileInputs.cache
+C:\SourceCode\MokAlive\MokAlive\MokAlive\obj\Release\MokAlive.exe
+C:\SourceCode\MokAlive\MokAlive\MokAlive\obj\Release\MokAlive.pdb
+C:\SourceCode\MokAlive\MokAlive\MokAlive\obj\Release\MokAlive.exe.config

@@ -1,0 +1,11 @@
+C:\SourceCode\MokAlive\MokAlive\MouseIdleMover\bin\Release\MouseIdleMover.exe.config
+C:\SourceCode\MokAlive\MokAlive\MouseIdleMover\bin\Release\MouseIdleMover.exe
+C:\SourceCode\MokAlive\MokAlive\MouseIdleMover\bin\Release\MouseIdleMover.pdb
+C:\SourceCode\MokAlive\MokAlive\MouseIdleMover\obj\Release\MouseIdleMover.csproj.AssemblyReference.cache
+C:\SourceCode\MokAlive\MokAlive\MouseIdleMover\obj\Release\MouseIdleMover.Form1.resources
+C:\SourceCode\MokAlive\MokAlive\MouseIdleMover\obj\Release\MouseIdleMover.Properties.Resources.resources
+C:\SourceCode\MokAlive\MokAlive\MouseIdleMover\obj\Release\MouseIdleMover.csproj.GenerateResource.cache
+C:\SourceCode\MokAlive\MokAlive\MouseIdleMover\obj\Release\MouseIdleMover.csproj.CoreCompileInputs.cache
+C:\SourceCode\MokAlive\MokAlive\MouseIdleMover\obj\Release\MouseIdleMover.exe
+C:\SourceCode\MokAlive\MokAlive\MouseIdleMover\obj\Release\MouseIdleMover.pdb
+C:\SourceCode\MokAlive\MokAlive\MouseIdleMover\obj\Release\MouseIdleMover.exe.config
