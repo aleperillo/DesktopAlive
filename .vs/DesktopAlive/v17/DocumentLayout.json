@@ -3,24 +3,12 @@
   "WorkspaceRootPath": "C:\\SourceCode\\MokAlive\\MokAlive\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1A9ACC08-536A-4220-9F72-F61B1EEDBEB1}|MouseIdleMover\\DesktopAliveV2.csproj|c:\\sourcecode\\mokalive\\mokalive\\mouseidlemover\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1A9ACC08-536A-4220-9F72-F61B1EEDBEB1}|MouseIdleMover\\DesktopAliveV2.csproj|solutionrelative:mouseidlemover\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3D7D921B-1494-491B-B471-BF7D76A9A18F}|DeskTopAliveV1\\DeskTopAliveV1.csproj|c:\\sourcecode\\mokalive\\mokalive\\desktopalivev1\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D7D921B-1494-491B-B471-BF7D76A9A18F}|DeskTopAliveV1\\DeskTopAliveV1.csproj|solutionrelative:desktopalivev1\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1A9ACC08-536A-4220-9F72-F61B1EEDBEB1}|MouseIdleMover\\DesktopAliveV2.csproj|c:\\sourcecode\\mokalive\\mokalive\\mouseidlemover\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{1A9ACC08-536A-4220-9F72-F61B1EEDBEB1}|MouseIdleMover\\DesktopAliveV2.csproj|solutionrelative:mouseidlemover\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D7D921B-1494-491B-B471-BF7D76A9A18F}|MokAlive\\MokAlive.csproj|C:\\SourceCode\\MokAlive\\MokAlive\\mokalive\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D7D921B-1494-491B-B471-BF7D76A9A18F}|MokAlive\\MokAlive.csproj|solutionrelative:mokalive\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D7D921B-1494-491B-B471-BF7D76A9A18F}|MokAlive\\MokAlive.csproj|C:\\SourceCode\\MokAlive\\MokAlive\\mokalive\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{3D7D921B-1494-491B-B471-BF7D76A9A18F}|MokAlive\\MokAlive.csproj|solutionrelative:mokalive\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1A9ACC08-536A-4220-9F72-F61B1EEDBEB1}|MouseIdleMover\\MouseIdleMover.csproj|c:\\sourcecode\\mokalive\\mokalive\\mouseidlemover\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1A9ACC08-536A-4220-9F72-F61B1EEDBEB1}|MouseIdleMover\\MouseIdleMover.csproj|solutionrelative:mouseidlemover\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1A9ACC08-536A-4220-9F72-F61B1EEDBEB1}|DeskTopAliveV2\\DesktopAliveV2.csproj|c:\\sourcecode\\mokalive\\mokalive\\desktopalivev2\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1A9ACC08-536A-4220-9F72-F61B1EEDBEB1}|DeskTopAliveV2\\DesktopAliveV2.csproj|solutionrelative:desktopalivev2\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,21 +18,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\SourceCode\\MokAlive\\MokAlive\\MouseIdleMover\\Program.cs",
-              "RelativeDocumentMoniker": "MouseIdleMover\\Program.cs",
-              "ToolTip": "C:\\SourceCode\\MokAlive\\MokAlive\\MouseIdleMover\\Program.cs",
-              "RelativeToolTip": "MouseIdleMover\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T15:25:45.964Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
@@ -55,52 +30,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "MainForm.cs [Design]",
-              "DocumentMoniker": "C:\\SourceCode\\MokAlive\\MokAlive\\MouseIdleMover\\MainForm.cs",
-              "RelativeDocumentMoniker": "MouseIdleMover\\MainForm.cs",
-              "ToolTip": "C:\\SourceCode\\MokAlive\\MokAlive\\MouseIdleMover\\MainForm.cs [Design]",
-              "RelativeToolTip": "MouseIdleMover\\MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\SourceCode\\MokAlive\\MokAlive\\DeskTopAliveV1\\MainForm.cs",
+              "RelativeDocumentMoniker": "DeskTopAliveV1\\MainForm.cs",
+              "ToolTip": "C:\\SourceCode\\MokAlive\\MokAlive\\DeskTopAliveV1\\MainForm.cs [Design]",
+              "RelativeToolTip": "DeskTopAliveV1\\MainForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T11:52:16.847Z",
+              "WhenOpened": "2025-10-16T16:22:05.986Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MainForm.cs",
-              "DocumentMoniker": "C:\\SourceCode\\MokAlive\\MokAlive\\MokAlive\\MainForm.cs",
-              "RelativeDocumentMoniker": "MokAlive\\MainForm.cs",
-              "ToolTip": "C:\\SourceCode\\MokAlive\\MokAlive\\MokAlive\\MainForm.cs",
-              "RelativeToolTip": "MokAlive\\MainForm.cs",
-              "ViewState": "AgIAAMgAAAAAAAAAAAAqwOAAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T11:57:58.371Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainForm.cs",
-              "DocumentMoniker": "C:\\SourceCode\\MokAlive\\MokAlive\\MouseIdleMover\\MainForm.cs",
-              "RelativeDocumentMoniker": "MouseIdleMover\\MainForm.cs",
-              "ToolTip": "C:\\SourceCode\\MokAlive\\MokAlive\\MouseIdleMover\\MainForm.cs",
-              "RelativeToolTip": "MouseIdleMover\\MainForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAALkAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T11:53:37.651Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "MainForm.cs [Design]",
-              "DocumentMoniker": "C:\\SourceCode\\MokAlive\\MokAlive\\MokAlive\\MainForm.cs",
-              "RelativeDocumentMoniker": "MokAlive\\MainForm.cs",
-              "ToolTip": "C:\\SourceCode\\MokAlive\\MokAlive\\MokAlive\\MainForm.cs [Design]",
-              "RelativeToolTip": "MokAlive\\MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\SourceCode\\MokAlive\\MokAlive\\DeskTopAliveV2\\MainForm.cs",
+              "RelativeDocumentMoniker": "DeskTopAliveV2\\MainForm.cs",
+              "ToolTip": "C:\\SourceCode\\MokAlive\\MokAlive\\DeskTopAliveV2\\MainForm.cs [Design]",
+              "RelativeToolTip": "DeskTopAliveV2\\MainForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T11:47:12.312Z",
+              "WhenOpened": "2025-10-16T16:22:03.466Z",
               "EditorCaption": " [Design]"
             }
           ]

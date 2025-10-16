@@ -3,9 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.12.35527.113
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeskTopAliveV1", "MokAlive\DeskTopAliveV1.csproj", "{3D7D921B-1494-491B-B471-BF7D76A9A18F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeskTopAliveV1", "DeskTopAliveV1\DeskTopAliveV1.csproj", "{3D7D921B-1494-491B-B471-BF7D76A9A18F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesktopAliveV2", "MouseIdleMover\DesktopAliveV2.csproj", "{1A9ACC08-536A-4220-9F72-F61B1EEDBEB1}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesktopAliveV2", "DeskTopAliveV2\DesktopAliveV2.csproj", "{1A9ACC08-536A-4220-9F72-F61B1EEDBEB1}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
